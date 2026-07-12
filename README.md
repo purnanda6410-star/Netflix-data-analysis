@@ -60,3 +60,19 @@ Netflix Movies and TV Shows Dataset
 28. Build a dashboard showing all major KPIs.
 29. Perform exploratory data analysis (EDA) to discover hidden insights.
 30. Generate actionable business insights for Netflix content strategy.
+
+## Key Insights
+
+• Movies are more common than TV Shows.
+
+• The United States produces the highest amount of Netflix content.
+
+• TV-MA is the most common content rating.
+
+• Netflix released the highest number of titles after 2015.
+
+• Drama and International Movies are among the most popular genres.
+
+• Family-friendly content has increased over recent years.
+
+• Some directors have created both Movies and TV Shows.
