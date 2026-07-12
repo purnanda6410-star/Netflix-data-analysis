@@ -76,3 +76,7 @@ Netflix Movies and TV Shows Dataset
 • Family-friendly content has increased over recent years.
 
 • Some directors have created both Movies and TV Shows.
+
+## Author
+
+**Purnanda Parida**
